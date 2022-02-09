@@ -26,4 +26,4 @@ The source code for the token can be found in the [AutenticaERC20.sol](https://g
 
 |  Network  | Address |
 | --------- | ------- |
-| Ethereum (Rinkeby) | [0x51536429019ec9485bA05eeF591BCA521170fF2f (https://rinkeby.etherscan.io/address/0x51536429019ec9485bA05eeF591BCA521170fF2f) |
+| Ethereum (Rinkeby) | [0x51536429019ec9485bA05eeF591BCA521170fF2f](https://rinkeby.etherscan.io/address/0x51536429019ec9485bA05eeF591BCA521170fF2f) |
