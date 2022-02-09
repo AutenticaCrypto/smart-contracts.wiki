@@ -1,7 +1,3 @@
-# Introduction
-
-[Autentica](https://www.autentica.io) is a technology company focused on enabling creators around the world to present, sell and authenticate their artwork. With the help of our technology, artists and digital creators can authenticate their artwork without exposing themselves to fraudulent use or duplicates.
-
 # Autentica Token ($AUT)
 
 Autentica Token ($AUT) is a community-focused token designed to fuel the ecosystem with a focus on rewarding the creators and traders.
