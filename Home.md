@@ -5,3 +5,4 @@
 # Smart Contracts
 
 * Autentica ERC-20: [Documentation](https://github.com/AutenticaCrypto/smart-contracts/wiki/Autentica-ERC-20)
+* Autentica ERC-721: [Documentation](https://github.com/AutenticaCrypto/smart-contracts/wiki/Autentica-ERC-721)
