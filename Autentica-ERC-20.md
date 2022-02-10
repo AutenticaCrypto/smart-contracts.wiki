@@ -1,6 +1,6 @@
-# Autentica Token ($AUT)
+# Autentica Token (_$AUT_)
 
-Autentica Token ($AUT) is a community-focused token designed to fuel the ecosystem with a focus on rewarding the creators and traders.
+Autentica Token (_$AUT_) is a community-focused token designed to fuel the ecosystem with a focus on rewarding the creators and traders.
 
 Additionally, the token is also used to provide reduced service costs, to honor and reward our community reviewers and editors, and to compensate our select group of investors, who cover the minting expenses for creators who don't want or know how to mint their own tokens.
 
@@ -8,7 +8,7 @@ The ultimate focus of our ongoing efforts is to adapt and evolve towards a Decen
 
 ## Technical
 
-The Autentica Token ($AUT) is a standard ERC-20 token created for the Ethereum blockchain, with a fixed supply of 1 billion. The token is built on top of the OpenZeppelin Contracts framework, a framework that has been heavily tested and audited by the community.
+The Autentica Token (_$AUT_) is a standard ERC-20 token created for the Ethereum blockchain, with a fixed supply of 1 billion. The token is built on top of the OpenZeppelin Contracts framework, a framework that has been heavily tested and audited by the community.
 
 | Name      | Symbol | Technology | Total Supply |
 | --------- | ------ | ---------- | ------------ |
