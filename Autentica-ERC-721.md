@@ -11,7 +11,7 @@ The smart contract inherits [OpenZeppelin Contracts](https://openzeppelin.com/co
 ### Types
 
 In order to support rolyaties and keep references to the investors that handled the NFT minting process on behalf of other creators we defined the following structure called `TokenDetails`
-```
+```solidity
 struct TokenDetails {
     /// Address of the wallet that created the token.
     address creator;
