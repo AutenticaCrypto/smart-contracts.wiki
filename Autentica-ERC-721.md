@@ -29,6 +29,78 @@ This structure enables us to determine who created the token, who minted it (the
 
 The additional storage that this smart contracts uses on top of the `ERC721URIStorage`, `ERC721Enumerable` and `AccessControl` is the address of the NFT Marketplace smart contract which handles the trading part and a mapping from token ID to the `TokenDetails` structure which contains information like the creator and investor address, royalty fee and the investor fee.
 
+### Operations
+
+#### Minting
+
+The standard minting process is to invoke the `mint` function with `tokenId` which represents a unique identifier for the NFT, `uri` which represents the Uniform Resource Identifier that identifies the JSON file describing the NFT, and `royaltyFee` which represents the royalties that the creator will earn from subsequent sales expressed as a percentage.
+
+```solidity
+/**
+ * @dev Creates a token for `_msgSender()`. The creator of the token and the owner of it will
+ * be assigned to `_msgSender()`.
+ *
+ * @param tokenId Token ID.
+ * @param uri Token URI.
+ * @param royaltyFee Royalty fee.
+ *
+ * See {ERC721-_mint}.
+ *
+ * Requirements:
+ *
+ * - The `royaltyFee` must be less than or equal to 100 * (10 ** DECIMALS), meaning 100%.
+ */
+function mint(uint256 tokenId, string memory uri, uint256 royaltyFee) external
+```
+
+#### Investor Minting
+
+If the creator is unable to mint the NFT due to the process's intricacy or the rising network gas fees, he/she can decide to mint the NFT through an investor. Prior to handing over the artwork to the _Investor_, he/she sets the `royaltyFee` that he/she wishes to earn from subsequent sales, as well as the `investorFee`, which represents the percentage that he/she gives to the _Investor_ from his/hers proceeds each time the NFT is traded.
+
+The investor then invokes the `investorMintingAndApproveMarketplace` function with the following parameters:
+* `creator` which represents the address of the one that created the artwork
+* `tokenId` which represents a unique identifier for the NFT
+* `uri` which represents the Uniform Resource Identifier that identifies the JSON file describing the NFT
+* `royaltyFee` which represents the royalties that the creator will earn from subsequent sales expressed as a percentage
+* `investorFee` which represents a percentage from the creator's proceeds that is shared with the _Investor_ each time the NFT is traded
+* `v`, `r` and `s` that represents the ECDSA signature which verifies that the parameter values were chosen by the creator.
+
+```solidity
+/**
+ * Creates a token on behalf of a creator and approves the Autentica Marketplace smart contract.
+ * The creator of the token and the owner of it will be assigned to `creator`
+ * while the investor will be set to `_msgSender()`.
+ *
+ * @param creator Token creator and owner.
+ * @param tokenId Token ID.
+ * @param uri Token URI.
+ * @param royaltyFee Royalty fee.
+ * @param investorFee Investor fee.
+ * @param v ECDSA `v` parameter.
+ * @param r ECDSA `r` parameter.
+ * @param s ECDSA `s` parameter.
+ *
+ * See {ERC721-_mint}.
+ *
+ * Requirements:
+ *
+ * - The `royaltyFee` must be less than or equal to 100 * (10 ** DECIMALS), meaning 100%.
+ * - the `investorFee` must be less than or equal to 100 * (10 ** DECIMALS), meaning 100%.
+ * - The investor can't be the creator.
+ * - The ECDSA signature must be signed by someone with the admin or operator role.
+ */
+function investorMintingAndApproveMarketplace(
+    address creator,
+    uint256 tokenId,
+    string memory uri,
+    uint256 royaltyFee,
+    uint256 investorFee,
+    uint8 v,
+    bytes32 r,
+    bytes32 s
+) external
+```
+
 ### Source Code
 
 The source code for the token can be found in the [AutenticaERC721.sol](https://github.com/AutenticaCrypto/smart-contracts/blob/main/contracts/AutenticaERC721.sol) file located in the `contracts` folder within this repository.
