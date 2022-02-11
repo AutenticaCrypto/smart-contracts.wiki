@@ -8,6 +8,27 @@ Minting NFTs can be a problem for many artists because of the technical aspects 
 
 The smart contract inherits [OpenZeppelin Contracts](https://openzeppelin.com/contracts/)'s `Context`, `ERC721URIStorage`, `ERC721Enumerable`, and `AccessControl` abstract contracts and implements the `IERC2981` and `IERC721Autentica` interfaces.
 
+### Types
+
+In order to support rolyaties and keep references to the investors that handled the NFT minting process on behalf of other creators we defined the following structure called `TokenDetails`
+```
+struct TokenDetails {
+    /// Address of the wallet that created the token.
+    address creator;
+    /// Address of the wallet who paid for gas fees.
+    address investor;
+    /// The value ranges between 0 and 100 multiplied by (10 ** DECIMALS).
+    uint256 royaltyFee;
+    /// The value ranges between 0 and 100 multiplied by (10 ** DECIMALS).
+    uint256 investorFee;
+}
+```
+This structure enables us to determine who created the token, who minted it (the creator or an investor), the royalty fee, and if the royalty fee should be shared with an investor if the token was not minted by the creator.
+
+### Storage
+
+The additional storage that this smart contracts uses on top of the `ERC721URIStorage`, `ERC721Enumerable` and `AccessControl` is the address of the NFT Marketplace smart contract which handles the trading part and a mapping from token ID to the `TokenDetails` structure which contains information like the creator and investor address, royalty fee and the investor fee.
+
 ### Source Code
 
 The source code for the token can be found in the [AutenticaERC721.sol](https://github.com/AutenticaCrypto/smart-contracts/blob/main/contracts/AutenticaERC721.sol) file located in the `contracts` folder within this repository.
