@@ -46,3 +46,14 @@ The protocol was designed with these goals in mind:
      * [1] the creator is payed if he is no longer the owner and the royalties are set to >0%                                              
      * [2] the investor is payed from creator's proceeds only if the NFT was minted by an investor                                         
 ```
+
+## Source Code
+
+The source code for the smart contract can be found in the [NFTMarketplace.sol](https://github.com/AutenticaCrypto/smart-contracts/blob/main/contracts/NFTMarketplace.sol) file located in the `contracts` folder within this repository.
+
+## Deployments
+
+|  Network  | Address |
+| --------- | ------- |
+| Ethereum (Rinkeby) | [0x12774EAd954F19DDe4142462C22E05F19452d320](https://rinkeby.etherscan.io/address/0x12774EAd954F19DDe4142462C22E05F19452d320) |
+| Binance Smart Chain (testnet)  | [0x621866d04C82Fbec31b1C67c5E4FAa904584CaFC](https://testnet.bscscan.com/address/0x621866d04C82Fbec31b1C67c5E4FAa904584CaFC) |
