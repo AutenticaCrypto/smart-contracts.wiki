@@ -196,6 +196,7 @@ This function performs the following actions:
     address indexed seller,
     address buyer,
     uint256 price,
+    uint256 ownerProceeds,
     uint256 creatorProceeds,
     uint256 investorProceeds
  );
@@ -218,6 +219,7 @@ This function performs the following actions:
     address buyer,
     address token,
     uint256 price,
+    uint256 ownerProceeds,
     uint256 creatorProceeds,
     uint256 investorProceeds
  );
