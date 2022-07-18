@@ -5,7 +5,6 @@
 The protocol was designed with these goals in mind:
 - to make it as accessible as possible to sellers by not requiring them to perform blockchain transactions when listing their NFTs for sale, hence saving on gas fees
 - to pay royalties by implementing the [ERC-2981](https://eips.ethereum.org/EIPS/eip-2981) standard as well as our own solution detailed in the [IERC721Autentica](https://github.com/AutenticaCrypto/smart-contracts/blob/main/contracts/IERC721Autentica.sol) interface
-- to support upgrades through the transparent proxy pattern avoiding the need for sellers to approve a new smart contract for their NFTs as the implementation evolves
 - to temporarily suspend the smart contract in the event of an emergency
 
 ## Architecture
@@ -233,5 +232,7 @@ The source code for the smart contract can be found in the [NFTMarketplace.sol](
 
 |  Network  | Address |
 | --------- | ------- |
+| Ethereum | [0xc731d111023b11EB39606B672Be35f20C6D88Af1](https://etherscan.io/address/0xc731d111023b11eb39606b672be35f20c6d88af1) |
+| Binance Smart Chain  | [0x1a224a1a77f76aac623571408c45789a173314c8](https://bscscan.com/address/0x1a224a1a77f76aac623571408c45789a173314c8) |
 | Ethereum (Rinkeby) | [0x12774EAd954F19DDe4142462C22E05F19452d320](https://rinkeby.etherscan.io/address/0x12774EAd954F19DDe4142462C22E05F19452d320) |
 | Binance Smart Chain (testnet)  | [0x621866d04C82Fbec31b1C67c5E4FAa904584CaFC](https://testnet.bscscan.com/address/0x621866d04C82Fbec31b1C67c5E4FAa904584CaFC) |
