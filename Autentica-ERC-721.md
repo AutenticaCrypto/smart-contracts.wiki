@@ -109,5 +109,7 @@ The source code for the token can be found in the [AutenticaERC721.sol](https://
 
 |  Network  | Address |
 | --------- | ------- |
+| Ethereum | [0x48a868dD45151800e306e83234c0EeF55E5BC624](https://etherscan.io/address/0x48a868dd45151800e306e83234c0eef55e5bc624) |
+| Binance Smart Chain  | [0xf262a3b2a6973db844b6c82187d917e3b7a89170](https://bscscan.com/address/0xf262a3b2a6973db844b6c82187d917e3b7a89170) |
 | Ethereum (Rinkeby) | [0x7E7821ef6C1D635f4E7f9Bc0964207CB0F10F45f](https://rinkeby.etherscan.io/address/0x7E7821ef6C1D635f4E7f9Bc0964207CB0F10F45f) |
 | Binance Smart Chain (testnet)  | [0x289a01be6A52B664D1C2EDEBB19F6C6419fb8229](https://testnet.bscscan.com/address/0x289a01be6A52B664D1C2EDEBB19F6C6419fb8229) |
